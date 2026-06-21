@@ -3,40 +3,54 @@
   "WorkspaceRootPath": "D:\\C# Projects\\OnlineGroceryShop_MS\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|d:\\c# projects\\onlinegroceryshop_ms\\onlinegroceryshop_ms\\view\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|solutionrelative:onlinegroceryshop_ms\\view\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|D:\\C# Projects\\OnlineGroceryShop_MS\\onlinegroceryshop_ms\\view\\admin\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
-      "RelativeMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|solutionrelative:onlinegroceryshop_ms\\view\\admin\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Paing Zin Ye Maung\\AppData\\Local\\Temp\\alwpcoiv..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|D:\\C# Projects\\OnlineGroceryShop_MS\\onlinegroceryshop_ms\\view\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
       "RelativeMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|solutionrelative:onlinegroceryshop_ms\\view\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|D:\\C# Projects\\OnlineGroceryShop_MS\\onlinegroceryshop_ms\\view\\seller\\billing.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
-      "RelativeMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|solutionrelative:onlinegroceryshop_ms\\view\\seller\\billing.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+      "AbsoluteMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|D:\\C# Projects\\OnlineGroceryShop_MS\\onlinegroceryshop_ms\\view\\admin\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|solutionrelative:onlinegroceryshop_ms\\view\\admin\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|D:\\C# Projects\\OnlineGroceryShop_MS\\onlinegroceryshop_ms\\view\\seller\\sellermaster.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
-      "RelativeMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|solutionrelative:onlinegroceryshop_ms\\view\\seller\\sellermaster.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+      "AbsoluteMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|D:\\C# Projects\\OnlineGroceryShop_MS\\onlinegroceryshop_ms\\view\\admin\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|solutionrelative:onlinegroceryshop_ms\\view\\admin\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Paing Zin Ye Maung\\AppData\\Local\\Temp\\kbzqkg2y..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|D:\\C# Projects\\OnlineGroceryShop_MS\\onlinegroceryshop_ms\\view\\admin\\categories.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|solutionrelative:onlinegroceryshop_ms\\view\\admin\\categories.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|D:\\C# Projects\\OnlineGroceryShop_MS\\onlinegroceryshop_ms\\view\\admin\\adminmaster.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
       "RelativeMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|solutionrelative:onlinegroceryshop_ms\\view\\admin\\adminmaster.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|D:\\C# Projects\\OnlineGroceryShop_MS\\onlinegroceryshop_ms\\view\\admin\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|solutionrelative:onlinegroceryshop_ms\\view\\admin\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|D:\\C# Projects\\OnlineGroceryShop_MS\\onlinegroceryshop_ms\\view\\admin\\sellers.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|solutionrelative:onlinegroceryshop_ms\\view\\admin\\sellers.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|D:\\C# Projects\\OnlineGroceryShop_MS\\onlinegroceryshop_ms\\view\\admin\\products.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|solutionrelative:onlinegroceryshop_ms\\view\\admin\\products.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|D:\\C# Projects\\OnlineGroceryShop_MS\\onlinegroceryshop_ms\\view\\seller\\billing.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|solutionrelative:onlinegroceryshop_ms\\view\\seller\\billing.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|d:\\c# projects\\onlinegroceryshop_ms\\onlinegroceryshop_ms\\view\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|solutionrelative:onlinegroceryshop_ms\\view\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|D:\\C# Projects\\OnlineGroceryShop_MS\\onlinegroceryshop_ms\\view\\admin\\products.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
       "RelativeMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|solutionrelative:onlinegroceryshop_ms\\view\\admin\\products.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|D:\\C# Projects\\OnlineGroceryShop_MS\\onlinegroceryshop_ms\\view\\seller\\sellermaster.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|solutionrelative:onlinegroceryshop_ms\\view\\seller\\sellermaster.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|D:\\C# Projects\\OnlineGroceryShop_MS\\onlinegroceryshop_ms\\view\\admin\\products.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|solutionrelative:onlinegroceryshop_ms\\view\\admin\\products.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|D:\\C# Projects\\OnlineGroceryShop_MS\\onlinegroceryshop_ms\\view\\seller\\billing.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -50,15 +64,7 @@
       "RelativeMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|solutionrelative:onlinegroceryshop_ms\\view\\admin\\categories.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|D:\\C# Projects\\OnlineGroceryShop_MS\\onlinegroceryshop_ms\\view\\admin\\sellers.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
-      "RelativeMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|solutionrelative:onlinegroceryshop_ms\\view\\admin\\sellers.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/D__C__PROJECTS_ONLINEGROCERYSHOP_MS_ONLINEGROCERYSHOP_MS_APP_DATA_GROCERYDB.MDF/True/SqlTable/dbo.ProductTbl.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|D:\\C# Projects\\OnlineGroceryShop_MS\\onlinegroceryshop_ms\\view\\admin\\categories.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
-      "RelativeMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|solutionrelative:onlinegroceryshop_ms\\view\\admin\\categories.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Paing Zin Ye Maung\\AppData\\Local\\Temp\\wctqrlas..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
@@ -69,6 +75,18 @@
     {
       "AbsoluteMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|D:\\C# Projects\\OnlineGroceryShop_MS\\onlinegroceryshop_ms\\asset\\lib\\bootstrap\\css\\bootstrap.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
       "RelativeMoniker": "D:0:0:{5113C7D7-A9CC-4515-A181-A3C61F63A517}|OnlineGroceryShop_MS\\OnlineGroceryShop_MS.csproj|solutionrelative:onlinegroceryshop_ms\\asset\\lib\\bootstrap\\css\\bootstrap.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Paing Zin Ye Maung\\AppData\\Local\\Temp\\kbzqkg2y..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Paing Zin Ye Maung\\AppData\\Local\\Temp\\kbzqkg2y..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Paing Zin Ye Maung\\AppData\\Local\\Temp\\alwpcoiv..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Paing Zin Ye Maung\\AppData\\Local\\Temp\\alwpcoiv..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame"
     }
   ],
   "DocumentGroupContainers": [
@@ -78,36 +96,135 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SQLQuery2.sql ",
+              "DocumentMoniker": "C:\\Users\\Paing Zin Ye Maung\\AppData\\Local\\Temp\\alwpcoiv..sql",
+              "ToolTip": "SQLQuery2.sql *",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-06-21T14:13:19.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dashboard.aspx",
+              "DocumentMoniker": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Admin\\Dashboard.aspx",
+              "RelativeDocumentMoniker": "OnlineGroceryShop_MS\\View\\Admin\\Dashboard.aspx",
+              "ToolTip": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Admin\\Dashboard.aspx",
+              "RelativeToolTip": "OnlineGroceryShop_MS\\View\\Admin\\Dashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-16T07:58:54.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Billing.aspx",
+              "DocumentMoniker": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Seller\\Billing.aspx",
+              "RelativeDocumentMoniker": "OnlineGroceryShop_MS\\View\\Seller\\Billing.aspx",
+              "ToolTip": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Seller\\Billing.aspx",
+              "RelativeToolTip": "OnlineGroceryShop_MS\\View\\Seller\\Billing.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-16T08:00:16.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Sellers.aspx",
+              "DocumentMoniker": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Admin\\Sellers.aspx",
+              "RelativeDocumentMoniker": "OnlineGroceryShop_MS\\View\\Admin\\Sellers.aspx",
+              "ToolTip": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Admin\\Sellers.aspx",
+              "RelativeToolTip": "OnlineGroceryShop_MS\\View\\Admin\\Sellers.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-16T07:58:32.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 6,
+              "Title": "AdminMaster.Master",
+              "DocumentMoniker": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Admin\\AdminMaster.Master",
+              "RelativeDocumentMoniker": "OnlineGroceryShop_MS\\View\\Admin\\AdminMaster.Master",
+              "ToolTip": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Admin\\AdminMaster.Master",
+              "RelativeToolTip": "OnlineGroceryShop_MS\\View\\Admin\\AdminMaster.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-18T18:16:09.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Categories.aspx",
+              "DocumentMoniker": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Admin\\Categories.aspx",
+              "RelativeDocumentMoniker": "OnlineGroceryShop_MS\\View\\Admin\\Categories.aspx",
+              "ToolTip": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Admin\\Categories.aspx",
+              "RelativeToolTip": "OnlineGroceryShop_MS\\View\\Admin\\Categories.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-16T07:57:49.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Dashboard.aspx.cs",
               "DocumentMoniker": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Admin\\Dashboard.aspx.cs",
               "RelativeDocumentMoniker": "OnlineGroceryShop_MS\\View\\Admin\\Dashboard.aspx.cs",
               "ToolTip": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Admin\\Dashboard.aspx.cs",
               "RelativeToolTip": "OnlineGroceryShop_MS\\View\\Admin\\Dashboard.aspx.cs",
-              "ViewState": "AgIAAFUAAAAAAAAAAAAuwGgAAABMAAAAAAAAAA==",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAUwEQAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-19T15:00:51.115Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Products.aspx",
-              "DocumentMoniker": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Admin\\Products.aspx",
-              "RelativeDocumentMoniker": "OnlineGroceryShop_MS\\View\\Admin\\Products.aspx",
-              "ToolTip": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Admin\\Products.aspx",
-              "RelativeToolTip": "OnlineGroceryShop_MS\\View\\Admin\\Products.aspx",
+              "DocumentIndex": 1,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Login.aspx",
+              "RelativeDocumentMoniker": "OnlineGroceryShop_MS\\View\\Login.aspx",
+              "ToolTip": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Login.aspx",
+              "RelativeToolTip": "OnlineGroceryShop_MS\\View\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2025-08-16T07:57:03.993Z",
+              "WhenOpened": "2025-08-18T15:51:51.866Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 4,
+              "Title": "SQLQuery1.sql ",
+              "DocumentMoniker": "C:\\Users\\Paing Zin Ye Maung\\AppData\\Local\\Temp\\kbzqkg2y..sql",
+              "ToolTip": "SQLQuery1.sql *",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-06-21T13:48:43.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "OnlineGroceryShop_MS\\View\\Login.aspx.cs",
+              "ToolTip": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Login.aspx.cs",
+              "RelativeToolTip": "OnlineGroceryShop_MS\\View\\Login.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T03:24:19.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "Products.aspx.cs",
               "DocumentMoniker": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Admin\\Products.aspx.cs",
               "RelativeDocumentMoniker": "OnlineGroceryShop_MS\\View\\Admin\\Products.aspx.cs",
@@ -120,80 +237,32 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Dashboard.aspx",
-              "DocumentMoniker": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Admin\\Dashboard.aspx",
-              "RelativeDocumentMoniker": "OnlineGroceryShop_MS\\View\\Admin\\Dashboard.aspx",
-              "ToolTip": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Admin\\Dashboard.aspx",
-              "RelativeToolTip": "OnlineGroceryShop_MS\\View\\Admin\\Dashboard.aspx",
+              "DocumentIndex": 10,
+              "Title": "Products.aspx",
+              "DocumentMoniker": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Admin\\Products.aspx",
+              "RelativeDocumentMoniker": "OnlineGroceryShop_MS\\View\\Admin\\Products.aspx",
+              "ToolTip": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Admin\\Products.aspx",
+              "RelativeToolTip": "OnlineGroceryShop_MS\\View\\Admin\\Products.aspx",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2025-08-16T07:58:54.093Z",
+              "WhenOpened": "2025-08-16T07:57:03.993Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Billing.aspx",
-              "DocumentMoniker": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Seller\\Billing.aspx",
-              "RelativeDocumentMoniker": "OnlineGroceryShop_MS\\View\\Seller\\Billing.aspx",
-              "ToolTip": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Seller\\Billing.aspx",
-              "RelativeToolTip": "OnlineGroceryShop_MS\\View\\Seller\\Billing.aspx",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2025-08-16T08:00:16.627Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Login.aspx.cs",
-              "DocumentMoniker": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Login.aspx.cs",
-              "RelativeDocumentMoniker": "OnlineGroceryShop_MS\\View\\Login.aspx.cs",
-              "ToolTip": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Login.aspx.cs",
-              "RelativeToolTip": "OnlineGroceryShop_MS\\View\\Login.aspx.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAABEAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-17T03:24:19.137Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Login.aspx",
-              "DocumentMoniker": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Login.aspx",
-              "RelativeDocumentMoniker": "OnlineGroceryShop_MS\\View\\Login.aspx",
-              "ToolTip": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Login.aspx",
-              "RelativeToolTip": "OnlineGroceryShop_MS\\View\\Login.aspx",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2025-08-18T15:51:51.866Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 11,
               "Title": "SellerMaster.Master",
               "DocumentMoniker": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Seller\\SellerMaster.Master",
               "RelativeDocumentMoniker": "OnlineGroceryShop_MS\\View\\Seller\\SellerMaster.Master",
               "ToolTip": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Seller\\SellerMaster.Master",
               "RelativeToolTip": "OnlineGroceryShop_MS\\View\\Seller\\SellerMaster.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
               "WhenOpened": "2025-08-21T17:15:09.528Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "AdminMaster.Master",
-              "DocumentMoniker": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Admin\\AdminMaster.Master",
-              "RelativeDocumentMoniker": "OnlineGroceryShop_MS\\View\\Admin\\AdminMaster.Master",
-              "ToolTip": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Admin\\AdminMaster.Master",
-              "RelativeToolTip": "OnlineGroceryShop_MS\\View\\Admin\\AdminMaster.Master",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2025-08-18T18:16:09.807Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 13,
               "Title": "Billing.aspx.cs",
               "DocumentMoniker": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Seller\\Billing.aspx.cs",
               "RelativeDocumentMoniker": "OnlineGroceryShop_MS\\View\\Seller\\Billing.aspx.cs",
@@ -206,7 +275,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 14,
               "Title": "dbo.BillTbl.sql",
               "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/D__C__PROJECTS_ONLINEGROCERYSHOP_MS_ONLINEGROCERYSHOP_MS_APP_DATA_GROCERYDB.MDF/True/SqlTable/dbo.BillTbl.sql",
               "ToolTip": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/D__C__PROJECTS_ONLINEGROCERYSHOP_MS_ONLINEGROCERYSHOP_MS_APP_DATA_GROCERYDB.MDF/True/SqlTable/dbo.BillTbl.sql",
@@ -215,7 +284,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 15,
               "Title": "Categories.aspx.cs",
               "DocumentMoniker": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Admin\\Categories.aspx.cs",
               "RelativeDocumentMoniker": "OnlineGroceryShop_MS\\View\\Admin\\Categories.aspx.cs",
@@ -227,19 +296,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Sellers.aspx",
-              "DocumentMoniker": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Admin\\Sellers.aspx",
-              "RelativeDocumentMoniker": "OnlineGroceryShop_MS\\View\\Admin\\Sellers.aspx",
-              "ToolTip": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Admin\\Sellers.aspx",
-              "RelativeToolTip": "OnlineGroceryShop_MS\\View\\Admin\\Sellers.aspx",
-              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2025-08-16T07:58:32.686Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 16,
               "Title": "dbo.ProductTbl.sql",
               "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/D__C__PROJECTS_ONLINEGROCERYSHOP_MS_ONLINEGROCERYSHOP_MS_APP_DATA_GROCERYDB.MDF/True/SqlTable/dbo.ProductTbl.sql",
               "ToolTip": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/D__C__PROJECTS_ONLINEGROCERYSHOP_MS_ONLINEGROCERYSHOP_MS_APP_DATA_GROCERYDB.MDF/True/SqlTable/dbo.ProductTbl.sql",
@@ -248,19 +305,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Categories.aspx",
-              "DocumentMoniker": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Admin\\Categories.aspx",
-              "RelativeDocumentMoniker": "OnlineGroceryShop_MS\\View\\Admin\\Categories.aspx",
-              "ToolTip": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\View\\Admin\\Categories.aspx",
-              "RelativeToolTip": "OnlineGroceryShop_MS\\View\\Admin\\Categories.aspx",
-              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2025-08-16T07:57:49.152Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 17,
               "Title": "wctqrlas..sql",
               "DocumentMoniker": "C:\\Users\\Paing Zin Ye Maung\\AppData\\Local\\Temp\\wctqrlas..sql",
               "ToolTip": "C:\\Users\\Paing Zin Ye Maung\\AppData\\Local\\Temp\\wctqrlas..sql",
@@ -269,7 +314,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 19,
               "Title": "bootstrap.min.css",
               "DocumentMoniker": "D:\\C# Projects\\OnlineGroceryShop_MS\\OnlineGroceryShop_MS\\Asset\\Lib\\Bootstrap\\css\\bootstrap.min.css",
               "RelativeDocumentMoniker": "OnlineGroceryShop_MS\\Asset\\Lib\\Bootstrap\\css\\bootstrap.min.css",
@@ -280,7 +325,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 18,
               "Title": "dbo.SellerTbl.sql",
               "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/D__C__PROJECTS_ONLINEGROCERYSHOP_MS_ONLINEGROCERYSHOP_MS_APP_DATA_GROCERYDB.MDF/True/SqlTable/dbo.SellerTbl.sql",
               "ToolTip": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/D__C__PROJECTS_ONLINEGROCERYSHOP_MS_ONLINEGROCERYSHOP_MS_APP_DATA_GROCERYDB.MDF/True/SqlTable/dbo.SellerTbl.sql",
